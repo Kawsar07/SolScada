@@ -26,17 +26,17 @@
 
 <!-- iOS -->
 <item>
-  <title>Version 5.0.6</title>
+  <title>Version 5.0.7</title>
   <description>
-    - Bug fixes and performance improvements
-    - UI improvements
-    - Security updates
+    - Improved login and password reset
+    - Better stability and performance
+    - Bug fixes and security updates
   </description>
-  <pubDate>Mon, 17 Aug 2026 12:00:00 +0000</pubDate>
+  <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
   <enclosure
     url="https://apps.apple.com/ca/app/solscada/id6756875745"
-    sparkle:version="5.0.6"
-    sparkle:shortVersionString="5.0.6"
+    sparkle:version="5.0.7"
+    sparkle:shortVersionString="5.0.7"
     sparkle:os="ios"
     type="application/octet-stream"
     length="1"/>
